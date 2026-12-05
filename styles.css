@@ -15,3 +15,4 @@
 /* About photo: replace assets/sean-needham.jpg to update. */
 .about-portrait{display:block;width:min(100%,280px);height:auto;margin-top:28px;border-radius:12px}
 
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.button-secondary{background:transparent;color:var(--green);border:1px solid var(--green)}.button-secondary:hover{background:#edf0e7}.card-result{background:#f3f6ee;border-left:3px solid var(--green);border-radius:4px;padding:14px 16px;margin:4px 0 14px}.card-result p{font-size:13px;margin:0 0 8px;color:var(--ink)}.card-result p:last-child{margin-bottom:0}.more-project{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px 28px;margin-top:22px}.more-project .eyebrow{margin-bottom:10px}.more-project h3{font-size:22px;margin-bottom:8px}.more-project p{font-size:14px;max-width:760px}.more-project a{font-size:13px;font-weight:600}
